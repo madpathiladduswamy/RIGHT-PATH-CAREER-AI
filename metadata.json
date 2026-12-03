@@ -1,0 +1,6 @@
+{
+  "name": "PATHLY AI 2.0",
+  "description": "Discover your direction. Build your future. An AI-powered personal career operating system for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
